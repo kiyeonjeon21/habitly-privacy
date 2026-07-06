@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habitly Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 22px 80px;
+    color: #1c1c1e; background: #ffffff;
+  }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 2.2em 0 .5em; }
+  .meta { color: #6b6b70; font-size: .92rem; margin-bottom: 1.6em; }
+  .summary { background: #f2f7f3; border: 1px solid #d9e6dd; border-radius: 12px; padding: 16px 18px; }
+  ul { padding-left: 1.25em; }
+  li { margin: .3em 0; }
+  a { color: #2e8b57; }
+  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 5px; font-size: .9em; }
+  hr { border: none; border-top: 1px solid rgba(127,127,127,.25); margin: 2.4em 0; }
+  .fine { color: #6b6b70; font-size: .92rem; font-style: italic; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6ea; background: #111113; }
+    .meta, .fine { color: #9a9aa0; }
+    .summary { background: #16241b; border-color: #294433; }
+    a { color: #57c78a; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Habitly Privacy Policy</h1>
+<p class="meta">
+  <strong>Effective date:</strong> July 6, 2026 &middot;
+  <strong>Developer:</strong> Kiyeon Jeon &middot;
+  <strong>Contact:</strong> <a href="mailto:kiyeon.jeon.21@gmail.com">kiyeon.jeon.21@gmail.com</a>
+</p>
+
+<p>Habitly is an AI coaching app for diet and exercise. This policy explains what
+information the app handles, what leaves your device, and what stays on it. It is
+written to match how the app actually works.</p>
+
+<h2>The short version</h2>
+<div class="summary">
+<ul>
+  <li><strong>No account, no login, no sign-up.</strong> Habitly has no user accounts or backend server.</li>
+  <li><strong>Your data lives on your device.</strong> Your logs, weight, chat history, and the coach's memory are stored locally and are not synced to any cloud.</li>
+  <li><strong>One external service: Google.</strong> To analyze meal photos and generate coaching replies, Habitly sends the relevant content to Google's Gemini models through Firebase AI Logic. That is the only place your personal content is sent.</li>
+  <li><strong>No ads, no tracking, no analytics.</strong> No advertising SDKs, no analytics or crash-reporting SDKs, no advertising identifier (IDFA), no third-party trackers.</li>
+</ul>
+</div>
+
+<h2>Information Habitly handles</h2>
+<p>You provide or generate this information as you use the app:</p>
+<ul>
+  <li><strong>Profile:</strong> the name you enter, your goal, current/target weight, and optional height, age, biological sex, and activity level.</li>
+  <li><strong>Food and exercise logs:</strong> meals (title, description, calories, macros) and workouts (type, duration, calories, notes).</li>
+  <li><strong>Meal photos:</strong> photos you take or choose to log a meal.</li>
+  <li><strong>Coach conversations:</strong> the messages you send the coach and its replies, plus facts it remembers about your goals and habits over time.</li>
+  <li><strong>Health &amp; fitness data (Apple Health):</strong> with your permission, Habitly reads your <strong>step count, body weight, and workouts</strong> from Apple Health to track your activity and weight trend. When you log a weight in the app, Habitly can write that single weight sample back to Apple Health. Habitly does not read or write any other Health data in the App Store version.</li>
+</ul>
+
+<h2>How your information is used</h2>
+<p>Your information is used only to run the app's features: tracking your day,
+estimating nutrition from photos, showing your weight trend, sending check-in
+reminders (local notifications), and giving you personalized coaching. It is not
+used for advertising or sold to anyone.</p>
+
+<h2>Processing by Google (Gemini via Firebase AI Logic)</h2>
+<p>Some features require an AI model that runs on Google's servers. For those
+features, Habitly sends the necessary content to Google's Gemini models through
+Firebase AI Logic:</p>
+<ul>
+  <li><strong>Meal / photo analysis:</strong> the photo (downscaled) and a prompt.</li>
+  <li><strong>Coaching chat and summaries:</strong> your message and, as context, your name, goal, calorie/protein/step numbers, meal titles, your weight <strong>trend</strong> (a summarized value, not raw Health samples), and the facts the coach has remembered.</li>
+  <li><strong>Exercise text parsing:</strong> the exercise text you type.</li>
+</ul>
+<p>Only the content needed for the requested feature is sent. Raw Apple Health
+samples are not sent — only summarized numbers (e.g., a step count or a weight
+trend) are included as context.</p>
+<p>Google processes this data to return the analysis or reply. Habitly uses
+Google's paid (Blaze) tier for Firebase AI Logic, under which Google's terms state
+that prompts and responses are <strong>not used to train Google's models</strong>.
+This protection depends on the project remaining on that tier and on Google's
+current data-use terms; please also review Google's own privacy terms for how they
+handle data they process:</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  <li><a href="https://firebase.google.com/support/privacy">Firebase / Google AI data use</a></li>
+</ul>
+
+<h2>Where your data is stored</h2>
+<p>All of the information listed above is stored <strong>locally on your
+device</strong> using Apple's on-device database and local app storage. Meal
+photos are kept in the app's private storage on your device. There is <strong>no
+cloud database, no iCloud/CloudKit sync, and no backend</strong> — your logs,
+chats, and coach memory never leave the device except as the summarized content
+sent to Google for processing, described above.</p>
+
+<h2>App Check (App Attest)</h2>
+<p>To prevent abuse of the AI service, Habitly uses Apple's App Attest through
+Firebase App Check. This produces a hardware-backed attestation that confirms
+requests come from a genuine copy of the app. It is a device-level security check;
+it is not tied to your identity and is not used as a tracking identifier.</p>
+
+<h2>What Habitly does not do</h2>
+<ul>
+  <li>No user accounts, no login, no email/password.</li>
+  <li>No advertising, no ad networks, no advertising identifier (IDFA), no cross-app/-site tracking.</li>
+  <li>No analytics or crash-reporting services.</li>
+  <li>No selling or renting of your data.</li>
+  <li>No sharing of your data with third parties other than Google, solely to provide the AI features described above.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<p>Because your data is stored on your device, <strong>deleting the Habitly app
+removes all of the data it stored</strong> (profile, logs, chats, coach memory,
+and photos). You can also revoke Apple Health access at any time in
+<strong>Settings → Health → Data Access &amp; Devices → Habitly</strong>, and turn
+off notifications in <strong>Settings → Notifications</strong>. Content sent to
+Google for a given request is processed to fulfill that request per Google's terms
+linked above.</p>
+
+<h2>Children</h2>
+<p>Habitly is not directed to children under 13 and does not knowingly collect
+information from children.</p>
+
+<h2>Security</h2>
+<p>Data on your device is protected by iOS's app sandbox and device protections.
+Requests to Google are sent over encrypted connections (HTTPS) and gated by App
+Attest.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted here with a new
+effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data:
+<a href="mailto:kiyeon.jeon.21@gmail.com">kiyeon.jeon.21@gmail.com</a></p>
+
+<hr>
+<p class="fine">Nutrition and coaching estimates in Habitly are approximate and are
+not medical advice.</p>
+
+</body>
+</html>
